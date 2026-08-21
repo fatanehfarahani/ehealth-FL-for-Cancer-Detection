@@ -1,4 +1,3 @@
-# ehealth-FL-for-Cancer-Detection
 
 # FLARE: Federated Learning and Reinforcement Optimization for Cancer Survival Models
 
